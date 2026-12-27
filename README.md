@@ -6,9 +6,23 @@ Hanwha Life | ex-eBay | ex-Samsung SDS
 
 > When an AI agent can execute a financial transaction, where should human responsibility begin and end?
 
-That question guides much of my work. I have 20 years of experience spanning embedded systems, biometric authentication, digital payments, and financial platforms. Today, I bring that experience to applied AI.
+That question guides much of my work. I have 20 years of experience spanning embedded systems, biometric authentication, digital payments, and financial platforms. Today, I apply that experience to AI agents for regulated environments: explicit authorization, deterministic execution, human approval, and auditable decisions.
 
 At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term investment platform that I launched with three other engineers in December 2025. I remain hands-on across system architecture, securities API integration, security, and production operations.
+
+## Selected projects
+
+| Project | What it shows |
+|---|---|
+| [family-checklist-demo](https://github.com/jungdo-lee/family-checklist-demo) | Family life-stage checklist and AI agent demo with approval cards, a policy gateway, an audit log, and an MCP server. All data is fictional. |
+| [gaia-agent](https://github.com/jungdo-lee/gaia-agent) | Tool-using agent for the Hugging Face Agents Course: 13/20 (65%) on the GAIA set, pass mark 30%. I traced an ungrounded answer to failing retrieval tools; replacing them cut that task from 11 steps to 3 and input tokens from 86,821 to 15,957. |
+
+## Highlights
+
+- Led the development of Samsung Pay's shared backend platform in collaboration with Samsung Electronics.
+- Helped develop a biometric authentication solution that earned Korea's first FIDO certification and contributed to the company's 2015 Presidential Award.
+- Built gift card and loyalty point channels at eBay Korea that generated an average of KRW 30 billion in monthly Smile Cash inflows.
+- Previously led 10 backend engineers across 10 web and mobile insurance projects at Hanwha Life.
 
 ## What I work on
 
@@ -27,13 +41,6 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 - Led a zero-downtime migration from a member-based data model to one that captures family relationships, using dual writes, backfills, and staged validation.
 - Integrated authentication and e-signature services, encrypted personal data, and masked it in logs.
 
-## Selected projects
-
-| Project | What it shows |
-|---|---|
-| [family-checklist-demo](https://github.com/jungdo-lee/family-checklist-demo) | Family life-stage checklist and AI agent demo with approval cards, a policy gateway, an audit log, and an MCP server. All data is fictional. |
-| [gaia-agent](https://github.com/jungdo-lee/gaia-agent) | Tool-using agent for the Hugging Face Agents Course. I traced an ungrounded answer to failing retrieval tools; replacing them cut that task from 11 steps to 3. |
-
 ## Experience
 
 | Period | Company | Role |
@@ -46,24 +53,21 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 | 2006 - 2012 | COWON Systems | Embedded and Android Software Engineer |
 
 <details>
-<summary><b>Highlights by company</b></summary>
+<summary><b>More by company</b></summary>
 
 **Hanwha Life**
 - Shipped the backend for related-stock recommendations in the app's AI report.
 - Wrote the API specification for integration with an affiliated securities firm and carried it through successive revisions.
-- Previously led 10 backend engineers across 10 web and mobile insurance projects.
 
 **Vani Studio** (Vietnam-focused fintech spun off from Hanwha Life)
 - Designed and built the end-to-end payment system for vani 2.0, including SmartPay and MoMo integrations, checkout, refunds, and transaction retries.
 - Designed and implemented a secure keypad algorithm and a shared encryption module.
 
 **eBay Korea**
-- Designed and implemented a standardized gift card API connecting four partner companies, and integrated external loyalty point programs. These channels generated an average of KRW 30 billion in monthly Smile Cash inflows.
+- Designed and implemented a standardized gift card API connecting four partner companies, and integrated external loyalty point programs.
 - Led the launch of the Smile mobile app and delivered recurring payments for Smile Pay.
 
 **Samsung SDS**
-- Led the development of Samsung Pay's shared backend platform in collaboration with Samsung Electronics.
-- Helped develop a biometric authentication solution that earned Korea's first FIDO certification and contributed to the company's 2015 Presidential Award.
 - Co-invented a session-based authentication method, granted as Korean patent KR 10-1883156.
 
 **COWON Systems**
@@ -73,7 +77,7 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 
 ## Tech
 
-- **AI:** LLM agents, Claude Code, MCP
+- **AI:** LLM agents, Claude API, Claude Code, MCP, smolagents, LiteLLM
 - **Backend:** Java, Spring Boot, Python, JavaScript, MySQL, OpenSearch
 - **Infrastructure:** AWS, Kubernetes, CI/CD
 - **Payments & security:** Payment gateways, FIDO, encryption, fraud detection
