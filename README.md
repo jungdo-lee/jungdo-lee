@@ -16,6 +16,7 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 |---|---|
 | [family-checklist-demo](https://github.com/jungdo-lee/family-checklist-demo) | Family life-stage checklist and AI agent demo with approval cards, a policy gateway, an audit log, and an MCP server. All data is fictional. |
 | [gaia-agent](https://github.com/jungdo-lee/gaia-agent) | Tool-using agent for the Hugging Face Agents Course: 13/20 (65%) on the GAIA set, pass mark 30%. I traced an ungrounded answer to failing retrieval tools; replacing them cut that task from 11 steps to 3 and input tokens from 86,821 to 15,957. |
+| [x100](https://github.com/jungdo-lee/x100) | Agent-to-agent commerce template with a seller, a buyer, and an evaluator that approves or rejects each delivery by explicit rules. 48 local checks run offline. Sample data only. |
 
 ## Highlights
 
