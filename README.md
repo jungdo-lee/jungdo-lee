@@ -39,8 +39,8 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 | Period | Company | Role |
 |---|---|---|
 | 2024 - Present | Hanwha Life | Senior Backend Engineer & Technical Lead |
-| 2021 - 2024 | Vanilla Studio | Senior Backend Engineer, Platform & Security (Founding Member) |
-| 2021 | Hanwha Life | Senior Backend Engineer, in-house venture that became Vanilla Studio |
+| 2021 - 2024 | Vani Studio | Senior Backend Engineer, Platform & Security (Founding Member) |
+| 2021 | Hanwha Life | Senior Backend Engineer, in-house venture that became Vani Studio |
 | 2017 - 2021 | eBay Korea | Product Owner, Smile Pay & Smile Cash |
 | 2012 - 2017 | Samsung SDS | Software Engineer, then Senior Software Engineer |
 | 2006 - 2012 | COWON Systems | Embedded and Android Software Engineer |
@@ -53,7 +53,7 @@ At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term 
 - Wrote the API specification for integration with an affiliated securities firm and carried it through successive revisions.
 - Previously led 10 backend engineers across 10 web and mobile insurance projects.
 
-**Vanilla Studio** (Vietnam-focused fintech spun off from Hanwha Life)
+**Vani Studio** (Vietnam-focused fintech spun off from Hanwha Life)
 - Designed and built the end-to-end payment system for vani 2.0, including SmartPay and MoMo integrations, checkout, refunds, and transaction retries.
 - Designed and implemented a secure keypad algorithm and a shared encryption module.
 
