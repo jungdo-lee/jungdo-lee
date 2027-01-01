@@ -10,6 +10,14 @@ That question guides much of my work. I have 20 years of experience spanning emb
 
 At Hanwha Life, I lead backend engineering for PLUS Pi, a gifting and long-term investment platform that I launched with three other engineers in December 2025. I remain hands-on across system architecture, securities API integration, security, and production operations.
 
+## Current work
+
+**Project SOLO** · Private research project
+
+How much software development can one engineer delegate to AI agents while staying accountable for what ships?
+
+I’m building a workflow that lets me check each requirement against test results before I decide whether to merge. In one recovery drill, I simulated a lost response after a pull request was created. On retry, the workflow found the original PR without creating a duplicate.
+
 ## Selected projects
 
 | Project | What it shows |
